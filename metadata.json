@@ -1,0 +1,8 @@
+{
+  "name": "Interior Central | Luxury Architects & Interior Designers",
+  "description": "Bengaluru’s premier luxury architecture and interior design studio specializing in bespoke homes, timeless elegance, and artisanal craftsmanship.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
